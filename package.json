@@ -1,0 +1,15 @@
+{
+  "name": "last-kick",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "country-flag-icons": "^1.6.20",
+    "esbuild": "^0.28.2",
+    "flag-icons": "^7.9.0",
+    "three": "^0.180.0"
+  }
+}

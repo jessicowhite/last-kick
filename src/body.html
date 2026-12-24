@@ -1,0 +1,24 @@
+<canvas id="gl"></canvas>
+<div id="fx"></div>
+<div id="load"><div class="ld"><b>LAST KICK</b><i><u id="bar"></u></i><span id="ldt">Building the stadium</span></div></div>
+<div id="warm" hidden><div class="ld"><b>Teams are lining up</b><i><u id="wb"></u></i></div></div>
+<section id="hud" hidden>
+  <div class="sb"><div class="r" id="s0"><img alt=""><b></b><em>0</em><span class="dots"></span></div><div class="r" id="s1"><img alt=""><b></b><em>0</em><span class="dots"></span></div><div class="sbf" id="sbf">Penalties</div></div>
+  <div class="tools"><button id="bView" title="Switch camera (V)">Camera</button><button id="bMute" title="Sound (M)">Sound on</button><button id="bPause" title="Pause (Esc)">Pause</button></div>
+  <div class="lt l" id="ltl"><div class="nm"><span class="no"></span><span class="n"></span></div><div class="pw"><i id="pw"></i><s></s></div><small></small></div>
+  <div class="lt r" id="ltr"><div class="nm"><span class="n"></span><span class="no"></span></div><small></small></div>
+  <div id="intro3"><small></small><h2></h2><p></p></div>
+  <div id="call"><h1></h1><p></p></div><div id="tim"></div><div id="sudden">Sudden death</div><div id="rep">Replay</div>
+  <div id="hint"></div>
+  <div id="touch"><button id="tCurlL">Curl left</button><button id="tKick">Hold to kick</button><button id="tCurlR">Curl right</button><button id="tChip">Chip</button></div>
+</section>
+<section id="menu" hidden>
+  <header><h1>Last Kick</h1><p>World final. 1–1 after extra time. It comes down to this.</p></header>
+  <div class="side a" data-s="0"><small>You</small><button class="tm"><img alt=""><span></span></button><div class="nav"><button class="pv" aria-label="Previous nation">‹</button><button class="pick">Change nation</button><button class="nx" aria-label="Next nation">›</button></div><p class="rt"></p><ol></ol><button class="sq">Edit squad and order</button></div>
+  <div class="side b" data-s="1"><small>Opponent</small><button class="tm"><img alt=""><span></span></button><div class="nav"><button class="pv" aria-label="Previous nation">‹</button><button class="pick">Change nation</button><button class="nx" aria-label="Next nation">›</button></div><p class="rt"></p><ol></ol><button class="sq">Edit squad</button></div>
+  <footer><div class="opts" id="opts"></div><div class="go"><button class="ghost" id="pk">Practice kicks</button><button class="ghost" id="ps">Practice saves</button><button class="cta" id="go">Start shootout</button></div></footer>
+</section>
+<div class="modal" id="mTeams" hidden><div class="card wide"><div class="mh"><h2>Choose a nation</h2><input id="q" placeholder="Search" aria-label="Search nations"><button class="x">Close</button></div><div class="grid" id="tg"></div></div></div>
+<div class="modal" id="mSquad" hidden><div class="card wide"><div class="mh"><h2 id="sqh"></h2><button class="ghost" id="sqr">Reset squad</button><button class="x">Done</button></div><div class="sqw"><div id="sql"></div><form id="sqf"></form></div></div></div>
+<div class="modal" id="mPause" hidden><div class="card"><h2>Paused</h2><p class="cred" id="fps"></p><div id="opts2" class="opts"></div><table class="keys"><tr><th>Taking</th><td>Mouse or WASD moves the marker. Hold click or Space for power, release to run up.</td></tr><tr><th></th><td>Click again as the boot meets the ball for perfect timing. Q/E curl, C chip, Shift stutter.</td></tr><tr><th>Keeping</th><td>A/D shuffle. Click a spot in the goal to dive there, or hold WASD and press Space.</td></tr><tr><th></th><td>S stays low, F waves your arms to put the taker off. V switches camera.</td></tr></table><p class="cred">Player heads adapted from <a href="https://www.triplegangers.com" target="_blank" rel="noopener">"Infinite, 3D Head Scan"</a> by Lee Perry-Smith, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>, modified. Body model: MakeHuman (CC0). Kick and running motion: mocap.cs.cmu.edu, created with funding from NSF EIA-0196217. All squads are fictional.</p><div class="go"><button class="ghost" id="quit">Quit to menu</button><button class="cta" id="res">Resume</button></div></div></div>
+<div class="modal clear" id="mEnd" hidden><div class="card endc"><small id="eh"></small><h1 id="et"></h1><p id="es"></p><div id="em"></div><div class="go"><button class="ghost" id="eq">Main menu</button><button class="cta" id="er">Play again</button></div></div></div>
