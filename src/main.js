@@ -3,7 +3,7 @@ import {loadAssets,A} from './assets.js';import {initCharacters,Player,HAIR_STYL
 import {World,PRESETS,GOAL} from './world.js';import {makeBall,Net} from './ballnet.js';import {Post} from './post.js';import {Game,DIFF} from './game.js';import {Audio3} from './audio.js';import {TEAMS,squad,savePlayer,resetSquad,kitsFor} from './teams.js';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];const el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.textContent=h;return e};
 const store={get(k,d){try{return JSON.parse(localStorage.getItem('lk.'+k))??d}catch{return d}},set(k,v){try{localStorage.setItem('lk.'+k,JSON.stringify(v))}catch{}}};
-const S=store.get('set',{a:'USA',b:'BRA',diff:1,role:'both',time:'night',arc:false,replay:true,view:'tv',qual:'auto',snd:true,ord:{}});
+const S=store.get('set',{a:'USA',b:'BRA',diff:1,role:'both',time:'night',arc:false,replay:true,view:'tv',qual:'high',snd:true,ord:{}});if(!store.get('hi',0)){if(S.qual==='auto'){S.qual='high';store.set('set',S)}store.set('hi',1)}
 const QUAL={low:{shadow:1024,shadow2:0,grass:0,crowdFar:.25,msaa:2,ao:0,pr:.7},med:{shadow:1024,shadow2:0,grass:35000,crowdFar:.5,msaa:4,ao:1,pr:.85},high:{shadow:2048,shadow2:0,grass:60000,crowdFar:.7,msaa:4,ao:1,pr:1}};
 const flagURL={};const flag=c=>flagURL[c]||(flagURL[c]='data:image/svg+xml;utf8,'+encodeURIComponent(A.flags[c]));const team=c=>TEAMS.find(t=>t.code===c)||TEAMS[0];
 let R,W,G,post,cam,audio,ballM,net,trophy,q,scale=1,running=false,paused=false,menuP=[];const touch=matchMedia('(pointer:coarse)').matches;if(touch)document.body.classList.add('touch');
